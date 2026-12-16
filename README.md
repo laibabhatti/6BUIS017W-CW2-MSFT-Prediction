@@ -25,7 +25,7 @@ This project predicts Microsoft's (MSFT) share price for the next trading day us
 - Ticker: MSFT (Microsoft)
 - Date range: 4th January 2021 - 31st December 2025 (1,255 trading days)
 - Price field: adjusted Close
-- Retrieved: 13/12/2026
+- Retrieved: 16/12/2026
 
 ## Features and target
 - Features: SMA_20 (MA20), SMA_50 (MA50), EMA_20, RSI (14 day)
